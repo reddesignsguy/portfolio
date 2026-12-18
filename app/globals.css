@@ -3,15 +3,9 @@
 @tailwind utilities;
 
 :root {
-  --background: transparent;
-  --foreground: transparent;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #101010;
-    --foreground: #d03a3a;
-  }
+  --background: #101010;
+  --foreground: #d03a3a;
+  color-scheme: dark;
 }
 
 body {
